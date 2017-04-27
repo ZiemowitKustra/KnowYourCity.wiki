@@ -1,0 +1,1 @@
+Wysyłamy raporty w komentarzach pod zmianami kodu
