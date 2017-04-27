@@ -1,0 +1,1 @@
+Raporty wysyłamy w komentarzach pod wysłanym kodem.
