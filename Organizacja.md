@@ -5,13 +5,13 @@ Piszemy raporty w formie zadanej poniżej.
 
 
 
-(zadania zaplanowane na dany dzień)
+1.(zadania zaplanowane na dany dzień)
 
-(zadanie, które udało się wykonać)
+2.(zadanie, które udało się wykonać)
 
-(napotkane trudności)
+3.(napotkane trudności)
 
-(szacowany czas pracy w ciągu dnia)
+4.(szacowany czas pracy w ciągu dnia)
 
-(z czego jest najbardziej zadowolony w dzisiejszym dniu pracy)
+5.(z czego jest najbardziej zadowolony w dzisiejszym dniu pracy)
 
