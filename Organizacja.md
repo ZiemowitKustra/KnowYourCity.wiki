@@ -1,17 +1,17 @@
-Ułatwienie dla każdego cotygodniowego Scrum Mastera
+Ułatwienie dla każdego cotygodniowego Scrum Master'a
 Piszemy raporty w formie zadanej poniżej. 
 
-(imię nazwisko)                                                                                                                (data)
+(imię nazwisko)   (data)
 
 
+1. Co zaplanowane na dany dzień?
 
-1.(zadania zaplanowane na dany dzień)
+2. Co zrobiłem dzisiaj?
 
-2.(zadanie, które udało się wykonać)
+3. Napotkane trudności i sposób ich ewentualnego rozwiązania.
 
-3.(napotkane trudności)
+4. Szacowany czas pracy w ciągu dnia.
 
-4.(szacowany czas pracy w ciągu dnia)
+5. Z czego jestem najbardziej zadowolony w dzisiejszym dniu pracy?
 
-5.(z czego jest najbardziej zadowolony w dzisiejszym dniu pracy)
-
+6. Co zrobię jutro?
