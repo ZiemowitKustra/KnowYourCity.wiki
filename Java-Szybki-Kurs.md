@@ -11,3 +11,7 @@ https://developer.android.com/studio/index.html
 Oraz książka która do Java-y i owego programu(.pdf do sciągnięcia):
 
 http://docer.pl/doc/n05s08c
+
+Strona z kursami do różnych jezyków programowania:
+
+http://miroslawzelent.pl/
