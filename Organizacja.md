@@ -4,7 +4,7 @@ Piszemy raporty w formie zadanej poniżej.
 (imię nazwisko)   (data)
 
 
-1. Co zaplanowane na dany dzień?
+1. Co miałem zaplanowane na dzisiaj?
 
 2. Co zrobiłem dzisiaj?
 
