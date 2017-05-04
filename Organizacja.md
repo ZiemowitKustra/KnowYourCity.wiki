@@ -17,3 +17,4 @@ Piszemy raporty w formie zadanej poniżej.
 6. Co zrobię jutro?
 
 Uwaga: Prz podziale zadań na osoby, edytujemy "karteczkę" Kanban'ową dopisując na jej końcu swoje imię.
+       Po wykonaniu danego zadania, dodaniu bądź też edycji pliku, strony itp. informujemy osoby pozostałe osoby.
