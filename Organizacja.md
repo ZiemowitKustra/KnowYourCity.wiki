@@ -15,3 +15,5 @@ Piszemy raporty w formie zadanej poniżej.
 5. Z czego jestem najbardziej zadowolony w dzisiejszym dniu pracy?
 
 6. Co zrobię jutro?
+
+Uwaga: Prz podziale zadań na osoby, edytujemy "karteczkę" Kanban'ową dopisując na jej końcu swoje imię.
