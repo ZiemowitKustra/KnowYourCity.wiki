@@ -4,6 +4,7 @@ Dawid:
 - Obsługa AppInventor: poziom zaawansowany
 
 Przemysław:
+-Obsługa AppInventor, bazy danych,  poziom zaawansowany
 
 Adrian:
 
