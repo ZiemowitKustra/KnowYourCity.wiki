@@ -1,6 +1,7 @@
 Hubert:
 
 Dawid:
+- Obsługa AppInventor: poziom zaawansowany
 
 Przemysław:
 
