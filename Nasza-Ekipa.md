@@ -8,7 +8,7 @@ Przemysław:
 - Obsługa AppInventor, bazy danych,  poziom zaawansowany
 
 Adrian:
--Bazy danych, php, MySQL poziom wysoki
+- Bazy danych, php, MySQL poziom wysoki
 
 Ziemowit:
 - Aplikacja ogólne działanie połączenia oraz portale społecznosciowe
