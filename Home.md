@@ -14,4 +14,6 @@ Aplikacja, która ma na celu ułatwianie poszukiwania znajomych w konkretnych pu
 3.Połączenie aplikacji z bazą danych
     Aplikacja w bazie danych zapisuje nasze konto oraz listę osób obserwujących a następnie łączy 2 konta poprzez tę listę. 
 
+4.Portale społecznościowe Aplikacja łączy urządzenia poprzez unormowany portal społecznościowy oraz listy znajomych (jeżeli 2-ch użytkowników używa aplikacji i jego znajomy z portalu również to powinni się oni widzieć)
+
 Jak coś wam się przypomni to dopisujcie tutaj 
