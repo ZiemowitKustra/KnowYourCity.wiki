@@ -11,6 +11,7 @@ Aplikacja, która ma na celu ułatwianie poszukiwania znajomych w konkretnych pu
 2.Mapa
     Stworzenie mapy na której będą znajdować się oznaczone punkty(potencjalnie kluby, bary etc.). W pierwszym założeniu dalej korzystamy z gotowych bibliotek Google. Jeżeli okaże się to możliwe(a musi) w dalszej części projektu i postępie prac należy zastanowić się nad połączeniem stworzonej mapy z danymi zbieranymi w bazie danych.
 
-3.
+3.Połączenie aplikacji z bazą danych
+    Aplikacja w bazie danych zapisuje nasze konto oraz listę osób obserwujących a następnie łączy 2 konta poprzez tę listę. 
 
 Jak coś wam się przypomni to dopisujcie tutaj 
