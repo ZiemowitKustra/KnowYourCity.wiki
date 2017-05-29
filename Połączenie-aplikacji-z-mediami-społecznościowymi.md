@@ -1,2 +1,2 @@
 Informacje na temat łączenia aplikacji z facebook'iem:
-- https://www.google.pl/url?sa=t&rct=j&q=&esrc=s&source=web&cd=5&ved=0ahUKEwj_o6aRioTUAhUBuSwKHYydCmcQFgg-MAQ&url=https%3A%2F%2Fwww.fizyka.umk.pl%2F~jacek%2Fdydaktyka%2Fmobilne%2Fandroid%2Freferaty%2F2013-2014%2FPKowalski_Facebook.pdf&usg=AFQjCNEt5ctmxZIGKNHesRmAdyz0NH52jw&sig2=mHfJMoUe4-X_zyaTjD5fdA&cad=rja
+- http://lukaszkosiorowski.pl/programowanie/logowanie-do-facebooka-w-aplikacji-android-facebook-sdk/
