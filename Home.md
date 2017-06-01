@@ -1,19 +1,26 @@
-Welcome to the KnowYourCity wiki!
-
-
-Backlog Produktu:
-
-Aplikacja, która ma na celu ułatwianie poszukiwania znajomych w konkretnych punktach w mieście o nazwie KnowYourCity. Aplikacja ta jest na wszystkie urządzenia mobilne które są zbudowane na systemie android. Jest ona napisana w języku Java.
-
-1.Lokalizacja(Hubert)
-     Podstawowym założeniem, w przypadku wyszukiwania lokalizacji będzie korzystanie z nadajnika GPS, który jest montowany w większości smartfonów. Zadanie to zostanie zrealizowane z pomocą Api Google Play(sam muszę doczytać o co chodzi). Po uzyskaniu dostępu do lokalizacji, program będzie poszukiwał punktów "geotagów" w promieniu 200 metrów i wskazywał skonkretyzowane punkty( w późniejszej wersji programu, najpierw te, w których będzie najwięcej naszych znajomych, bądź osób z konkretnym statusem (np.chętny na poznanie nowych ludzi)
-
-2.Mapa
-    Stworzenie mapy na której będą znajdować się oznaczone punkty(potencjalnie kluby, bary etc.). W pierwszym założeniu dalej korzystamy z gotowych bibliotek Google. Jeżeli okaże się to możliwe(a musi) w dalszej części projektu i postępie prac należy zastanowić się nad połączeniem stworzonej mapy z danymi zbieranymi w bazie danych.
-
-3.Połączenie aplikacji z bazą danych
-    Aplikacja w bazie danych zapisuje nasze konto oraz listę osób obserwujących a następnie łączy 2 konta poprzez tę listę. 
-
-4.Portale społecznościowe Aplikacja łączy urządzenia poprzez unormowany portal społecznościowy oraz listy znajomych (jeżeli 2-ch użytkowników używa aplikacji i jego znajomy z portalu również to powinni się oni widzieć)
-
-Jak coś wam się przypomni to dopisujcie tutaj 
+Backlog Produktu
+ 
+KnowYourCity™
+  
+    Zarys pomysłu aplikacji powstał 27 kwietnia 2017 roku, przed zajęciami INPG rozpoczynającymi nasz projekt, a co za tym idzie naszą pracę w sześcioosobowym zespole developerskim. 
+Podstawowymi założeniem aplikacji jest wykorzystywanie telefonu do szybkiego i wygodnego znalezienia informacji o danym budynku oraz liczbie znajomych w okolicy, odpowiednio poprzez moduł lokalizacji oraz media społecznościowe. Użytkownik aplikacji po skierowaniu telefonu na konkretny budynek otrzymuję zwięzłą listę najważniejszych informacji, ewentualny link do strony(o ile takowa istnieje) oraz listę znajomych w najbliższej okolicy budynku.W przypadku wyszukiwania lokalizacji aplikacja korzystać będzie z nadajnika GPS, który jest montowany w większości smartfonów. Po uzyskaniu dostępu do lokalizacji, program będzie poszukiwał punktów "geotagów" w promieniu 200 metrów i wskazywał konkretne punkty. W planach mamy skatalogowanie bardziej znanych budynków w Krakowie, jednak nic nie stało na przeszkodzie aby rozszerzyć zakres działania aplikacji na teren całej Polski lub nawet Europy. Wstępnie planowane media społecznościowe do wdrożenia: Facebook, Twitter, Instagram, Snapchat, WhatsApp. 
+ 
+Lokalizacja.
+Pierwszą funkcjonalnością jaką zdecydowaliśmy się osiągnąć było odczytywanie obecnej lokalizacji telefonu, a dokładniej współrzędnych geograficznych oraz adresu, jako podstawa do określenia położenia użytkownika na mapie oraz określenia jego odległości od poszczególnych obiektów. W obecnej fazie aplikacja podaje adres, lokalizacje oraz przenosi użytkownika do mapy Googla i pokazuje jego obecna położenie.
+ 
+Mapa punktów.
+Stworzenie mapy na której będą znajdować się oznaczone punkty (skatalogowane budynki). W dalszej części projektu należy zastanowić się nad połączeniem stworzonej mapy z danymi zbieranymi w bazie danych. Jednak w obecnej fazie aplikacji zawiesiliśmy pracę nad mapą.
+ 
+Baza danych.
+Rozwój aplikacji niesie ze sobą większą ilość gromadzonych danych. Przed wkroczeniem w poważniejszą fazę testów konieczne jest stworzenie bazy danych. Jednak nie będzie to możliwe przed komercjalizacją naszej aplikacji ze względu na koszt utrzymanie bazy.
+ 
+Portale społecznościowe.
+W założeniu aplikacja ma pomagać znaleźć znajomych w okolicy. Wspomagać się będzie listami znajomych. W tym celu należy połączyć się z mediami społecznościowymi. Na chwilę obecną nasza aplikacja łączy się z Twitterem, przekierowuje użytkownika na stronę główną, gdzie może się zalogować lub utworzyć konto. Wraz z postępem prac będziemy dodawać kolejne portale w celu zmaksymalizowania liczby wykrywanych znajomych w okolicy. 
+ 
+Logo.
+Nasza aplikacja potrzebuje prostego i zapadającego w pamięć symbolu.
+Każdy członek zespołu stara się wymyślić coś oryginalnego, jeśli uważa że jego pomysł jest warty uwagi, wysyła go do osoby odpowiedzialnej za logo. Następnie w określonym terminie tworzona jest ankieta, gdzie odbywa się głosowanie. Logo które otrzymało największą ilość głosów zostało wykorzystane podczas umieszczania aplikacji w sklepie Play.
+ 
+Sklep Play.
+Wstępna wersja naszej aplikacji została przygotowane do umieszczenia w sklepie Play, oraz sklepie SlideME gdzie każdy może ją pobrać i wypróbować. W fazie testów będziemy chcieli aby jak najwięcej osób sprawdziło działanie naszego produktu i raportowało swoje uwagi oraz ewentualnie znalezione błędy.
+ 
