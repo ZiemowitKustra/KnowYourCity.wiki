@@ -2,7 +2,8 @@ Backlog Produktu
  
 KnowYourCity™
   
-    Zarys pomysłu aplikacji powstał 27 kwietnia 2017 roku, przed zajęciami INPG rozpoczynającymi nasz projekt, a co za tym idzie naszą pracę w sześcioosobowym zespole developerskim. 
+Zarys pomysłu aplikacji powstał 27 kwietnia 2017 roku, przed zajęciami INPG rozpoczynającymi nasz projekt, a co za tym idzie naszą pracę w sześcioosobowym zespole developerskim. 
+
 Podstawowymi założeniem aplikacji jest wykorzystywanie telefonu do szybkiego i wygodnego znalezienia informacji o danym budynku oraz liczbie znajomych w okolicy, odpowiednio poprzez moduł lokalizacji oraz media społecznościowe. Użytkownik aplikacji po skierowaniu telefonu na konkretny budynek otrzymuję zwięzłą listę najważniejszych informacji, ewentualny link do strony(o ile takowa istnieje) oraz listę znajomych w najbliższej okolicy budynku.W przypadku wyszukiwania lokalizacji aplikacja korzystać będzie z nadajnika GPS, który jest montowany w większości smartfonów. Po uzyskaniu dostępu do lokalizacji, program będzie poszukiwał punktów "geotagów" w promieniu 200 metrów i wskazywał konkretne punkty. W planach mamy skatalogowanie bardziej znanych budynków w Krakowie, jednak nic nie stało na przeszkodzie aby rozszerzyć zakres działania aplikacji na teren całej Polski lub nawet Europy. Wstępnie planowane media społecznościowe do wdrożenia: Facebook, Twitter, Instagram, Snapchat, WhatsApp. 
  
 Lokalizacja.
